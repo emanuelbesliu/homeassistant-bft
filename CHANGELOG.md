@@ -5,6 +5,13 @@ All notable changes to the BFT Home Assistant Integration will be documented in 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.5](https://github.com/emanuelbesliu/homeassistant-bft/compare/v2.1.4...v2.1.5) (2026-12-28)
+
+
+### Bug Fixes
+
+* remove aiohttp from manifest requirements ([8d0b5a4](https://github.com/emanuelbesliu/homeassistant-bft/commit/8d0b5a47256d714c602d71bad9a4a1eaa9e76907))
+
 ## [2.1.4](https://github.com/emanuelbesliu/homeassistant-bft/compare/v2.1.3...v2.1.4) (2026-07-01)
 
 
